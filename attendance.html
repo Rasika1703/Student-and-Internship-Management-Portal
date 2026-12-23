@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Attendance</h1>
+        <p>Check your daily internship attendance here.</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About Us</a> |
+        <a href="internship.html">Internships</a> |
+        <a href="registration.html">Registration</a> |
+        <a href="student-dashboard.html">Dashboard</a> |
+        <a href="attendance.html">Attendance</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="faq.html">FAQ</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="html-reference.html">HTML Reference</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>My Attendance Details</h2>
+
+            <p><strong>Student Name:</strong> Rasika</p>
+            <p><strong>Course:</strong> Web Development</p>
+            <p><strong>Duration:</strong> 3 Months</p>
+            <p><strong>Month:</strong> December 2026</p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Attendance Record</h2>
+
+            <table border="1" cellpadding="8">
+                <caption>Daily Attendance Details</caption>
+
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Date</th>
+                        <th>Day</th>
+                        <th>Attendance</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><time datetime="2026-12-01">01-12-2026</time></td>
+                        <td>Tuesday</td>
+                        <td>Present</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td><time datetime="2026-12-02">02-12-2026</time></td>
+                        <td>Wednesday</td>
+                        <td>Present</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td><time datetime="2026-12-03">03-12-2026</time></td>
+                        <td>Thursday</td>
+                        <td>Absent</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td><time datetime="2026-12-04">04-12-2026</time></td>
+                        <td>Friday</td>
+                        <td>Present</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td><time datetime="2026-12-05">05-12-2026</time></td>
+                        <td>Saturday</td>
+                        <td>Present</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Monthly Attendance Summary</h2>
+
+            <table border="1" cellpadding="8">
+                <tr>
+                    <th>Total Working Days</th>
+                    <th>Present Days</th>
+                    <th>Absent Days</th>
+                    <th>Attendance</th>
+                </tr>
+
+                <tr>
+                    <td>100</td>
+                    <td>85</td>
+                    <td>15</td>
+                    <td>85%</td>
+                </tr>
+            </table>
+
+            <p>Attendance Percentage:</p>
+            <progress value="85" max="100">85%</progress>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Apply for Leave</h2>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label for="name">Student Name:</label><br>
+                    <input type="text" id="name" name="name" placeholder="Enter your name">
+                </p>
+
+                <p>
+                    <label for="date">Leave Date:</label><br>
+                    <input type="date" id="date" name="date">
+                </p>
+
+                <p>
+                    <label for="reason">Reason for Leave:</label><br>
+                    <textarea id="reason" name="reason" rows="4" cols="30"
+                        placeholder="Enter your reason"></textarea>
+                </p>
+
+                <button type="submit">Submit Leave Request</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student and Internship Management Portal</p>
+        <a href="student-dashboard.html">Back to Dashboard</a>
+    </footer>
+
+</body>
+</html>

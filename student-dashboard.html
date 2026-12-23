@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Dashboard</h1>
+        <p>Welcome to your dashboard</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About Us</a> |
+        <a href="internship.html">Internships</a> |
+        <a href="registration.html">Registration</a> |
+        <a href="student-dashboard.html">Dashboard</a> |
+        <a href="attendance.html">Attendance</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="faq.html">FAQ</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="html-reference.html">HTML Reference</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>My Profile</h2>
+
+            <div>
+                <p><strong>Name:</strong> Rasika</p>
+                <p><strong>Course:</strong> Engineering</p>
+                <p><strong>Department:</strong> ENTC</p>
+                <p><strong>Year:</strong> Final Year</p>
+                <p><strong>Email:</strong> student@gmail.com</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>My Internship Details</h2>
+
+            <table border="1" cellpadding="8">
+                <tr>
+                    <th>Internship Name</th>
+                    <th>Duration</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Web Development</td>
+                    <td>3 Months</td>
+                    <td>Ongoing</td>
+                </tr>
+
+                <tr>
+                    <td>Python Programming</td>
+                    <td>2 Months</td>
+                    <td>Completed</td>
+                </tr>
+
+                <tr>
+                    <td>Data Science</td>
+                    <td>3 Months</td>
+                    <td>Not Started</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>My Progress</h2>
+
+            <p>Web Development Course:</p>
+            <progress value="70" max="100">70%</progress>
+
+            <p>Assignments Completed:</p>
+            <meter min="0" max="100" value="80">80%</meter>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>My Attendance</h2>
+
+            <p>Total Working Days: 100</p>
+            <p>Present Days: 85</p>
+            <p>Absent Days: 15</p>
+            <p>Attendance: 85%</p>
+
+            <a href="attendance.html">View Full Attendance</a>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>My Daily Notes</h2>
+
+            <p contenteditable="true">
+                Today I completed my HTML practical work.
+                I also learned about tables, forms and different HTML tags.
+            </p>
+
+            <p spellcheck="true">
+                I want to improve my programming and communication skills.
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Important Information</h2>
+
+            <p title="Student account status">Account Status: Active</p>
+
+            <p dir="ltr">Student Portal Information</p>
+
+            <p lang="en">Welcome to my student dashboard.</p>
+
+            <p draggable="true">This is an example of draggable text.</p>
+
+            <p translate="no">Student Dashboard</p>
+
+            <p tabindex="0">You can select this paragraph using the keyboard.</p>
+
+            <p accesskey="h">Sample paragraph with an access key.</p>
+
+            <p hidden>This is a hidden message.</p>
+
+            <div inert>
+                <p>This content is currently inactive.</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Search Internship</h2>
+
+            <form action="internship.html" method="get">
+                <label for="search">Enter Internship Name:</label>
+                <input type="search" id="search" name="internship"
+                       placeholder="Search internship">
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Other Information</h2>
+
+            <p>Click the button to see a small help message.</p>
+
+            <button popovertarget="help">Help</button>
+
+            <div id="help" popover>
+                <p>For any problem, please contact the support team.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Student and Internship Management Portal</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+</body>
+</html>

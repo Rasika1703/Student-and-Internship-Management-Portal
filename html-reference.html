@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tags Reference</title>
+</head>
+<body>
+
+    <header>
+        <h1>HTML Tags Reference</h1>
+        <p>Learning Different HTML Tags and Their Uses</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About Us</a> |
+        <a href="internship.html">Internships</a> |
+        <a href="registration.html">Registration</a> |
+        <a href="student-dashboard.html">Dashboard</a> |
+        <a href="attendance.html">Attendance</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="faq.html">FAQ</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="html-reference.html">HTML Reference</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>1. Basic HTML Tags</h2>
+
+            <table border="1">
+                <tr>
+                    <th>HTML Tag</th>
+                    <th>Purpose</th>
+                    <th>Example</th>
+                </tr>
+
+                <tr>
+                    <td>&lt;html&gt;</td>
+                    <td>Defines an HTML document.</td>
+                    <td>&lt;html lang="en"&gt;</td>
+                </tr>
+
+                <tr>
+                    <td>&lt;head&gt;</td>
+                    <td>Contains page information.</td>
+                    <td>&lt;head&gt;</td>
+                </tr>
+
+                <tr>
+                    <td>&lt;title&gt;</td>
+                    <td>Sets the browser page title.</td>
+                    <td>&lt;title&gt;Home&lt;/title&gt;</td>
+                </tr>
+
+                <tr>
+                    <td>&lt;body&gt;</td>
+                    <td>Contains visible page content.</td>
+                    <td>&lt;body&gt;</td>
+                </tr>
+
+                <tr>
+                    <td>&lt;div&gt;</td>
+                    <td>Groups block-level content.</td>
+                    <td>&lt;div&gt;Student Details&lt;/div&gt;</td>
+                </tr>
+
+                <tr>
+                    <td>&lt;span&gt;</td>
+                    <td>Groups inline content.</td>
+                    <td>&lt;span&gt;Student&lt;/span&gt;</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>2. Heading and Text Tags</h2>
+
+            <h1>Heading One</h1>
+            <h2>Heading Two</h2>
+            <h3>Heading Three</h3>
+            <h4>Heading Four</h4>
+            <h5>Heading Five</h5>
+            <h6>Heading Six</h6>
+
+            <p>This is a paragraph.</p>
+            <b>This is bold text.</b>
+            <br>
+            <strong>This is important text.</strong>
+            <br>
+            <i>This is italic text.</i>
+            <br>
+            <u>This is underlined text.</u>
+            <br>
+            <mark>This is highlighted text.</mark>
+            <br>
+            <small>This is small text.</small>
+            <br>
+            <del>Deleted text</del>
+            <br>
+            <abbr title="HyperText Markup Language">HTML</abbr>
+        </section>
+
+        <section>
+            <h2>3. List Tags</h2>
+
+            <h3>Unordered List</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <h3>Ordered List</h3>
+            <ol>
+                <li>Register</li>
+                <li>Login</li>
+                <li>Apply</li>
+            </ol>
+
+            <h3>Description List</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Used to create web pages.</dd>
+
+                <dt>CSS</dt>
+                <dd>Used to style web pages.</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>4. Link and Image Tags</h2>
+
+            <p>
+                <a href="index.html">Visit Home Page</a>
+            </p>
+
+            <img src="assets/devtech-logo.webp"
+                 alt="DevTech Logo"
+                 width="150">
+
+            <figure>
+                <img src="assets/devtech-logo.webp"
+                     alt="Portal Logo"
+                     width="150">
+                <figcaption>Our Portal Logo</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>5. Table Tags</h2>
+
+            <table border="1">
+                <caption>Sample Student Table</caption>
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Course</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Rasika</td>
+                        <td>Engineering</td>
+                    </tr>
+                    <tr>
+                        <td>Priya</td>
+                        <td>Engineering</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Total Students: 2</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2>6. Form Tags</h2>
+
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <br><br>
+
+                <label for="course">Course:</label>
+                <select id="course" name="course">
+                    <option>Computer Engineering</option>
+                    <option>ENTC</option>
+                </select>
+                <br><br>
+
+                <label for="message">Message:</label>
+                <textarea id="message" rows="3"></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>7. Semantic HTML Tags</h2>
+
+            <p>
+                Semantic tags describe the meaning of different parts
+                of a web page.
+            </p>
+
+            <ul>
+                <li>&lt;header&gt; - Defines the header.</li>
+                <li>&lt;nav&gt; - Defines navigation links.</li>
+                <li>&lt;main&gt; - Defines the main content.</li>
+                <li>&lt;section&gt; - Defines a section.</li>
+                <li>&lt;article&gt; - Defines independent content.</li>
+                <li>&lt;aside&gt; - Defines additional content.</li>
+                <li>&lt;footer&gt; - Defines the footer.</li>
+                <li>&lt;address&gt; - Defines contact information.</li>
+                <li>&lt;details&gt; - Defines expandable information.</li>
+                <li>&lt;summary&gt; - Defines a details heading.</li>
+                <li>&lt;figure&gt; - Defines independent media content.</li>
+                <li>&lt;figcaption&gt; - Defines a figure caption.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>8. Other HTML Tags</h2>
+
+            <code>print("Hello World")</code>
+
+            <pre>
+Student Portal
+Welcome Students
+            </pre>
+
+            <p>Keyboard key: <kbd>Enter</kbd></p>
+
+            <blockquote>
+                Education helps us build a better future.
+            </blockquote>
+
+            <p>Sample quotation: <q>Keep learning every day.</q></p>
+
+            <p>Current course progress:</p>
+            <progress value="60" max="100">60%</progress>
+
+            <p>Skill level:</p>
+            <meter min="0" max="10" value="8">8</meter>
+
+            <p>Last Updated:
+                <time datetime="2026-12-23">23 December 2026</time>
+            </p>
+        </section>
+
+        <section>
+            <h2>9. SVG Example</h2>
+
+            <svg width="200" height="120" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="180" height="90"
+                      fill="lightblue" stroke="black"/>
+                <text x="35" y="65" font-size="18" fill="black">
+                    Student Portal
+                </text>
+            </svg>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student and Internship Management Portal.</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+</body>
+</html>
